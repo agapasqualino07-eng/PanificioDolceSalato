@@ -1,12 +1,13 @@
 {
-  "periodo": "novembre 2026",
+  "periodo": "dicembre 2026",
   "intro": "Le specialità di stagione cambiano con i mesi. Per ordinare o sapere cosa c'è oggi al banco, chiama il 351 5571151.",
   "mese": {
     "foto": [
-      "assets/img/specialita/panini-novembre.webp"
+      "assets/img/specialita/schiacciata-1.webp",
+      "assets/img/specialita/schiacciata-2.webp"
     ],
-    "nome": "I panini di novembre",
-    "desc": "Mortadella e granella di pistacchio nel panino intrecciato al sesamo. Wurstel con la patatina fritta intera nell'hot dog. Due panini che fanno dimenticare la pausa pranzo di sempre. Chiama e prenotali."
+    "nome": "Le schiacciate di dicembre",
+    "desc": "Fuori la pasta dorata, dentro broccoli e formaggio filante. Una fetta basta per scaldare una sera d'inverno, una schiacciata intera per la tavola delle feste. Chiama e prenotala per dicembre."
   },
   "items": [
     {
