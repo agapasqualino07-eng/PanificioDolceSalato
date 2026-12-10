@@ -85,6 +85,6 @@ Nel periodo estivo: granite e gelati di nostra produzione.
 - Pane: da € 4,00 al kg
 - Stuzzicheria: gusti e prezzo su richiesta
 
-## Specialità di ottobre 2026
+## Specialità di dicembre 2026
 
-- Rame di Napoli: dolci di ottobre glassati al pistacchio, cioccolato, Biscoff e nocciola. Per ordinare, chiamare il 351 5571151.
+- Schiacciate di dicembre: schiacciata con broccoli e formaggio filante. Per ordinare, chiamare il 351 5571151.
